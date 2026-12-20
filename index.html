@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechStore</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        section {
+            padding: 25px;
+            text-align: center;
+        }
+
+       .tarjeta {
+    background-color: white;
+    padding: 20px;
+    margin: 25px auto;
+    width: 250px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+        button {
+            background-color: #243b55;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Diseño para celulares */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 10px;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin-bottom: 10px;
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TechStore</h1>
+        <p>Tu tienda de tecnología</p>
+    </header>
+
+    <section>
+    <h2>Nuestros productos</h2>
+
+    <div class="tarjeta">
+        <h3>Laptop</h3>
+        <p>Ideal para estudiar y trabajar.</p>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Audífonos</h3>
+        <p>Disfruta de tu música favorita.</p>
+        <button>Ver producto</button>
+    </div>
+
+    <!-- AQUÍ DEBE IR EL FORMULARIO -->
+
+    <div class="tarjeta">
+        <h2>¡Conócenos!</h2>
+        <input type="text" id="nombre"
+        placeholder="Escribe tu nombre">
+
+        <button onclick="saludarUsuario()">Enviar</button>
+
+        <p id="resultado"></p>
+    </div>
+
+
+        </div>
+
+<div class="tarjeta">
+    <h2 id="mensaje">Esta es mi primera página interactiva!</h2>
+
+    <button onclick="cambiarMensaje()">
+        Cambiar mensaje
+    </button>
+</div>
+
+    </section>
+<script>
+    function saludar() {
+        alert(Esta es mi primera página interactiva!);
+    }
+
+</script>
+<script>
+    function cambiarMensaje() {
+        document.getElementById("mensaje").textContent =
+            "¡Estoy aprendiendo desarrollo web!";
+    }
+    function saludarUsuario() {
+    let nombre = document.getElementById("nombre").value;
+
+    document.getElementById("resultado").textContent =
+        "¡Hola, " + nombre + "! Bienvenido a TechStore.";
+}
+</script>
+
+</body>
+</html>
